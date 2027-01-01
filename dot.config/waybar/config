@@ -11,6 +11,7 @@
 		"sway/window"
 	],
 	"modules-right": [
+		"disk",
 		"custom/weather",
 		"cpu",
 		"memory",
@@ -44,6 +45,20 @@
 			"locked": "",
 			"unlocked": ""
 		}
+	},
+	
+	"sway/window": {
+		"format": "{}",
+		"max-length": 60,
+		"rewrite": {
+			"(.*)Mozilla Firefox(.*)": "🌎 $1",
+			"(.*)Google Chrome(.*)": "Chrome 🌎 $1",
+			"(.*)zsh(.*)": "> [$1]"
+		}
+	},
+	"disk": {
+		"interval": 30,
+		"format": "|🛢 {percentage_used}% used |",
 	},
 	"sway/mode": {
 		"format": "<span style=\"italic\">{}</span>"
